@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Computer Engineering Student @ Chulalongkorn University</strong><br />
-  Frontend / full-stack developer · React · Next.js · TypeScript
+  Full-stack developer · React · Next.js · React Native · Node.js · PostgreSQL
 </p>
 
 <p align="center">
@@ -18,12 +18,13 @@
 
 ## 🔎 Open to
 
-**June–September 2027 internship** (frontend / full-stack / software engineering) · Bangkok, Thailand
+**Summer 2027 internship, from 1 June 2027** (full-stack / frontend / software engineering) · Bangkok, Thailand
 
 ## 👨‍💻 About
 
 - 🎓 B.Eng. Computer Engineering, Chulalongkorn University (GPAX 3.79 after 2 semesters)
-- 🤝 Frontend developer on **CUpid**, a campus app, at Thinc. (7-person team)
+- 🤝 Full-stack developer on **CUpid**, a campus app, at Thinc. (React Native, Go, 7-person Agile team)
+- 🗄️ Sole backend developer for the **Vetva Hackathon 2027** website, in progress ([code](https://github.com/mixerror/vetva-project-be))
 - 🏅 Third Runner-Up, Hack Hed Dee Hackathon (336 teams)
 - 🥈 2nd place with **GreenLoop** (team of 9, as Project Manager), ODOS Summer Camp
 
@@ -31,19 +32,19 @@
 
 **Programming Languages**
 
-<img src="https://skillicons.dev/icons?i=ts,js,java,html,css" alt="Programming languages" />
+<img src="https://skillicons.dev/icons?i=ts,js,java,py,go,html,css" alt="Programming languages" />
 
 **Frameworks & Libraries**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,express" alt="Frameworks and libraries" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,nodejs,express" alt="Frameworks and libraries" />
 
-React Native (Expo) · Web Audio API · MediaPipe
+React Native (Expo) · Web Audio API
 
 **Tools & Technologies**
 
-<img src="https://skillicons.dev/icons?i=mongodb,firebase,git,github,gradle" alt="Tools and technologies" />
+<img src="https://skillicons.dev/icons?i=postgres,supabase,mongodb,firebase,aws,git,github,gradle" alt="Tools and technologies" />
 
-Jira · JUnit · Render
+SQL · Jira · Jest · JUnit
 
 ## 📌 Projects
 
